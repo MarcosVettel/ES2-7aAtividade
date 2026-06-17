@@ -1,20 +1,40 @@
 # PulseAgenda
 
-## Tecnologias
+Sistema de gerenciamento de consultas desenvolvido para clínicas, consultórios e centros de saúde, com foco na organização da agenda, visualização rápida dos atendimentos do dia e acompanhamento do fluxo de pacientes.
 
-**Backend:** Java + Spring Boot 
-**Frontend:** React
-**Banco de Dados:** PostgreSQL
-**Build Backend:** Maven 
-**Build Frontend:** npm
-**Versionamento:** Git + GitHub 
-**CI/CD:** GitHub Actions 
-**Containers:** Docker
-**Produção:** AWS 
+---
 
-## Sobre o projeto
+## Tecnologias Utilizadas
 
-O PulseAgenda é uma versão alternativa de gestão de consultas, focada em organização, visualização rápida do dia e acompanhamento do fluxo de atendimento para clínicas, consultórios e centros de saúde.
+### Backend
+
+* Java
+* Spring Boot
+* Maven
+
+### Frontend
+
+* React
+* npm
+
+### Banco de Dados
+
+* PostgreSQL
+
+### DevOps e Infraestrutura
+
+* Git e GitHub
+* GitHub Actions (CI/CD)
+* Docker
+* AWS
+
+---
+
+## Visão Geral
+
+O **PulseAgenda** é uma solução alternativa para gestão de consultas médicas, oferecendo uma interface intuitiva para acompanhamento da rotina de atendimento, controle de agendamentos e melhor organização das atividades clínicas.
+
+---
 
 ## Estrutura do Projeto
 
@@ -33,18 +53,35 @@ pulse-agenda/
 └── apresentacao_completa.html
 ```
 
-### Iniciar
+---
+
+## Executando o Projeto
+
+### Inicialização
+
+Na raiz do projeto, execute:
 
 ```bash
-cd pulse-agenda
 docker-compose up -d --build
 ```
 
-### Acessando
+O Docker irá construir as imagens necessárias e iniciar todos os serviços em segundo plano.
 
-**[http://localhost:3000](http://localhost:3000)**
+---
 
-### Desligar
+## Acesso à Aplicação
+
+Após a inicialização, a aplicação estará disponível em:
+
+```text
+http://localhost:3000
+```
+
+---
+
+## Encerrando os Serviços
+
+Para interromper e remover os containers em execução:
 
 ```bash
 docker-compose down
